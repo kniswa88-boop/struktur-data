@@ -1,0 +1,16 @@
+Nama = "Niswatun khasanah" 
+target = "a"
+
+
+posisi = -1
+
+for i in range(len(Nama)):
+    if Nama[i] == target:
+        posisi = i
+        break
+
+if posisi != -1:
+    print(f"Huruf '{target}' pertama ditemukan pada indeks ke-{posisi}")
+
+else:
+    print("Huruf tidak ditemukan.")
